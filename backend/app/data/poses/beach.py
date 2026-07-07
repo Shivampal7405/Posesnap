@@ -1,0 +1,48 @@
+from app.data.poses.types import Pose, PosePrimitives
+
+BEACH_POSES: list[Pose] = [
+    Pose(
+        id="beach_walk_f",
+        name="Shore Walk",
+        gender="female",
+        vibe=["candid", "luxury", "cinematic"],
+        scene=["beach"],
+        difficulty="easy",
+        description="Walk along the water's edge, one arm swinging, chin slightly down",
+        framing_hint="Shoot from the side · Low angle · Wide",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="beach_arms_up_f",
+        name="Wave Hello",
+        gender="female",
+        vibe=["candid", "adventure"],
+        scene=["beach"],
+        difficulty="easy",
+        description="Both arms raised above head, slight body twist, big smile optional",
+        framing_hint="Full body · Low angle · Use 0.5x wide",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="beach_sit_sand_n",
+        name="Sand Sit",
+        gender="neutral",
+        vibe=["candid", "cinematic", "editorial"],
+        scene=["beach"],
+        difficulty="easy",
+        description="Sit on sand, knees up, arms around knees, gaze at horizon",
+        framing_hint="Eye level · 1x lens · Rule of thirds",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="beach_lean_back_m",
+        name="Shoreline Lean",
+        gender="male",
+        vibe=["luxury", "editorial", "cinematic"],
+        scene=["beach"],
+        difficulty="easy",
+        description="Stand ankles in water, lean slightly back, arms behind head",
+        framing_hint="Full body · Eye level · 1x",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+]

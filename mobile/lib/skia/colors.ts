@@ -1,0 +1,5 @@
+export const SKELETON_COLOR = 'rgba(242, 201, 76, 0.85)'
+export const SKELETON_DIM = 'rgba(242, 201, 76, 0.35)'
+export const JOINT_COLOR = 'rgba(242, 201, 76, 1.0)'
+export const JOINT_FILL = 'rgba(8, 8, 16, 0.9)'
+export const GLOW_COLOR = 'rgba(242, 201, 76, 0.18)'

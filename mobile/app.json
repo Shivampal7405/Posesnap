@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "PoseSnap",
+    "slug": "posesnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "posesnap",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "PoseSnap uses your camera to analyze scenes and suggest poses.",
+        "NSPhotoLibraryAddUsageDescription": "PoseSnap saves your photos to your gallery.",
+        "NSLocationWhenInUseUsageDescription": "PoseSnap optionally uses your location to improve scene detection."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#080810",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.posesnap.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-media-library",
+      "expo-font",
+      "expo-location",
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "PoseSnap uses your camera to analyze scenes and suggest poses.",
+          "enableMicrophonePermission": true,
+          "microphonePermissionText": "PoseSnap uses your microphone when recording reels."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      [
+        "expo-router",
+        {
+          "origin": "https://posesnap.app"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": "https://posesnap.app"
+      },
+      "eas": {
+        "projectId": "f8fb845d-86d4-40ea-bff7-f5e00c403147"
+      }
+    }
+  }
+}

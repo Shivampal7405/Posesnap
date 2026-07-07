@@ -1,0 +1,48 @@
+from app.data.poses.types import Pose, PosePrimitives
+
+CITY_POSES: list[Pose] = [
+    Pose(
+        id="city_walk_editorial_f",
+        name="Street Editorial",
+        gender="female",
+        vibe=["editorial", "luxury", "cinematic"],
+        scene=["city"],
+        difficulty="easy",
+        description="Mid-stride walk, chin down slightly, jacket open, confidence",
+        framing_hint="Shoot from front slightly low · 1x · Full body",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="city_corner_m",
+        name="Corner Cool",
+        gender="male",
+        vibe=["editorial", "cinematic", "candid"],
+        scene=["city"],
+        difficulty="easy",
+        description="Stand at street corner, one hand in pocket, looking down the street",
+        framing_hint="Slightly wide · Street perspective · 1x",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="city_steps_n",
+        name="City Steps",
+        gender="neutral",
+        vibe=["candid", "adventure", "cinematic"],
+        scene=["city", "monument"],
+        difficulty="easy",
+        description="Sit on city steps, elbows on knees, casual confidence",
+        framing_hint="Eye level · 1x · Include steps context",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="city_rooftop_f",
+        name="Rooftop Gaze",
+        gender="female",
+        vibe=["luxury", "editorial"],
+        scene=["city"],
+        difficulty="easy",
+        description="Standing at edge, arms loose at sides, gazing at skyline profile",
+        framing_hint="Side profile · Eye level · City behind you",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+]

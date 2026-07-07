@@ -1,0 +1,48 @@
+from app.data.poses.types import Pose, PosePrimitives
+
+MOUNTAIN_POSES: list[Pose] = [
+    Pose(
+        id="mtn_wide_stance_m",
+        name="Summit Stance",
+        gender="male",
+        vibe=["adventure", "cinematic", "editorial"],
+        scene=["mountain"],
+        difficulty="easy",
+        description="Wide stance, arms slightly out at sides, chin up toward sky",
+        framing_hint="Step back · Use 0.5x · Shoot from hip height",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="mtn_arms_wide_f",
+        name="Summit Spin",
+        gender="female",
+        vibe=["adventure", "candid", "cinematic"],
+        scene=["mountain"],
+        difficulty="easy",
+        description="Arms wide open, slight lean back, face up toward sky",
+        framing_hint="Step back · Low angle · Portrait mode",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="mtn_sit_edge_n",
+        name="Edge Sit",
+        gender="neutral",
+        vibe=["cinematic", "editorial", "luxury"],
+        scene=["mountain"],
+        difficulty="easy",
+        description="Sit on edge, legs out, gaze toward the horizon",
+        framing_hint="Eye level · Wide shot · 1x lens",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+    Pose(
+        id="mtn_lookback_f",
+        name="Over the Shoulder",
+        gender="female",
+        vibe=["luxury", "editorial", "cinematic"],
+        scene=["mountain"],
+        difficulty="easy",
+        description="Walk forward, look back over shoulder, hair movement",
+        framing_hint="Shoot from behind · Slightly low · 1x",
+        primitives=PosePrimitives(shoulderWidth=0.25, torsoAngle=0.0, hipOffset=0.0, leftArmAngle=70, rightArmAngle=70, leftElbowBend=0.1, rightElbowBend=0.1, stanceWidth=0.2, leftKneeBend=0.0, rightKneeBend=0.0, weightShift=0.0, headTilt=0.0, chinAngle=0.0, movementEnergy=0.0),
+    ),
+]
